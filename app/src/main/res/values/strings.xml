@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">paateresia</string>
+
+    <string name="healthy_recipes_string">1.Fruit salad\nA mixture of fresh fruits like bananas, apple and oranges.\n\n
+    2. Grilled chicken\nLow-fat grilled chicken served with vegetables.\n\n
+    3. Vegetable Stir Fry\nCarrots, brocoli, and peppers cooked lightly.\n\n
+    4. Oatmeal Breakfast\nOats with milk and fruits.\n\n5. Avocado Toast\nWhole grain bread topped with avocado.\n\n
+    6. Boiled Eggs\nRich in protein and easy to prepare.\n\n7. Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n
+    8. Brown rice and beans\nHealthy and full of fiber.\n\n9. Baked Fish\nFish baked with lemon and spices.\n\n
+    10. Greek yogurt with honey\nGood for digestion and very nutritious</string>
+
+    <string name="nutrition">
+        Nutrition Tips\n\n
+        1. Eat a balanced diet\n
+        Include carbohydrates, proteins, and healthy fats in every meal.\n\n
+        2. Stay hydrated\nDrink plenty of water throughout the day to support body functions.\n\n
+        3. Eat more fruits and vegetables\nThey are rich in minerals, vitamins, and fiber.\n\n
+        4. Choose whole grains\nOpt for brown rice, oats, and whole wheat instead of refined grains.\n\n
+        5. Limit sugar intake\nReduce consumption of sugary drinks and snacks.\n\n
+        6. Include protein in meals\nEat foods like eggs, beans, fish, and lean meat.\n\n
+        7. Reduce salt intake\nToo much salt can increase risk of high blood pressure.\n\n
+        8. Eat healthy fats\nChoose sources like avocados, nuts, and olive oil.\n\n
+        9. Dont skip breakfast\nStart your day with a healthy meal for energy and focus.\n\n
+        10. Practice portion control\nAvoid overeating by eating moderate portions.
+    </string>
+
+    <string name="meditation">Meditation Guide\n\n
+        1. Find a quiet space\nChoose a calm and peaceful place where you wont be disturbed.\n\n
+        2. Sit comfortably\nSit in a relaxed position with your back straight.\n\n
+        3. Focus on your breath\nBreathe in slowly through your nose and out through your mouth.\n\n
+        4. Be present\nLet go of thoughts about the past or future and stay in the moment.\n\n
+        5. Start small\nBegin with 5-10 minutes and gradually increase your time.\n\n
+        6. Use a calm mindset\nDont force your thoughts away-just observe them and let them pass.\n\n
+        7. Practice regularly\nMeditate daily to build consistency and mental clarity.\n\n
+        8. Relax your body\nRelease tension from your shoulders, neck, and face.\n\n
+        9. Try guided meditation\nListen to calming instructions if youre a beginner.\n\n
+        10. End gently\nSlowly open your eyes and take a moment before returning to your day.
+    </string>
+
+    <string name="hydration">
+        Hydration reminder\n\n
+        1. Drink water regularly throughout the day.\n
+        2. Dont wait until you feel thirsty.\n
+        3. Carry a water bottle with you.\n
+        4. Take small sips often to stay refreshed.\n
+        5. Stay hydrated for better health and focus.
+    </string>
+
+    <string name="exercise">Exercise guide\n\n
+        1. Warm up\nStart with light movements to prepare your body.\n\n
+        2. Choose your activity\nPick an exercise you enjoy like walking, running, or stretching.\n\n
+        3. Start slowly\nBegin at a comfortable pace and avoid overexertion.\n\n
+        4 Maintain proper form\nKeep good posture to prevent injuries.\n\n
+        5. Stay hydrated\\nDrink water before, during, and after exercise.\n\n
+        6. Listen to your body\nStop if you feel pain or dizziness.\n\n
+        7. Be consistent\nExercise regularly for better results.\n\n
+        8. Cool down\nEnd with gentle stretches to relax your muscles.\n\n
+        9. Rest when needed\nAllow time for recovery between sessions.\n\n
+        10. Stay motivated\nSet goals and track your progress.
+    </string>
+
+    <string name="motivation">Daily motivation\n\n
+        1. Start your day positive\nSet a clear intention for the day ahead.\n\n
+        2. Believe in yourself\nTrust your abilities and stay confident.\n\n
+        3. Take small steps\nProgress is made one step at a time.\n\n
+        4. Stay focused\nAvoid distractions and keep your goals in mind.\n\n
+
+    </string>
+</resources>
